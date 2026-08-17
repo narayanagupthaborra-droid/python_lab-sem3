@@ -1,0 +1,5 @@
+name =input("enter your name:")
+age = int(("enter your age:"))
+height = float(input("enter your ht in cms:"))
+print("\n student name:",name)
+print()
